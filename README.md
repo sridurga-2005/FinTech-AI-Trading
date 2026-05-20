@@ -1,2 +1,3 @@
 # FinTech-AI-Trading
-FinTech AI Description
+FinTech AI trading strategy optimization using ML models refers to improving trading strategies in financial markets by applying machine learning algorithms on historical and real-time market data. It uses models such as decision trees, random forest, and lstm to analyze price trends, trading volume, and market behavior to predict future price movements and generate buy or sell signals. These models are trained on past data and improved using techniques like backtesting and hyperparameter tuning to increase prediction accuracy and reduce risk. The main goal is to optimize trading decisions, maximize returns, and minimize losses by making data-driven and objective predictions without human emotion.
+
